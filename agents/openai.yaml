@@ -1,0 +1,4 @@
+interface:
+  display_name: "十分钟读书"
+  short_description: "把书籍、课件与笔记压缩成可打印的一页彩色阅读总结图片"
+  default_prompt: "Use $shifenzhongdushu to turn the attached book and study materials into a printable one-page Chinese reading summary."
